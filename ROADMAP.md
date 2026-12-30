@@ -1,4 +1,4 @@
-# Roadmap: 1 January to 31 December 2027
+# Roadmap: 2 January to 31 December 2027
 
 Red team first, then purple. Two hours every weekday (a morning lesson and an evening lab), one commit every weekday, one write-up every Friday. Saturday is an optional bonus block and nothing on a weekday depends on it.
 
@@ -6,7 +6,7 @@ Until June everything runs in the browser (TryHackMe free rooms and AttackBox, P
 
 Every resource is free. Paid exams are optional and not needed to finish the year.
 
-**Day 0, Fri 1 Jan:** free accounts and the first Pre Security room.
+**Day 0, Sat 2 Jan:** free accounts and the first Pre Security room. (1 January is a family day.)
 
 
 ## Phase 1: Foundations (January to March, browser only)

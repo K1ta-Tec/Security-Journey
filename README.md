@@ -1,6 +1,6 @@
 # Security-Journey
 
-My 2027 security journey, from 1 January to 31 December 2027: red team (penetration testing) first, then purple (attack and defence together) from August, with Red Hat Linux along the way.
+My 2027 security journey, from 2 January to 31 December 2027: red team (penetration testing) first, then purple (attack and defence together) from August, with Red Hat Linux along the way.
 
 Two hours every weekday. One commit every weekday. One write-up every Friday.
 
