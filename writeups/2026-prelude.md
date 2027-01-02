@@ -1,4 +1,8 @@
-# Week 1: Foundations and setup
+# Prelude: December 2026
+
+This was my first start, in December 2026, on a blue team first plan. The journey restarted on 2 January 2027 as red team first, then purple. See the [roadmap](../ROADMAP.md).
+
+## Original Week 1: Foundations and setup
 
 Dates: Fri 11 Dec and 14 to 18 Dec 2026
 
